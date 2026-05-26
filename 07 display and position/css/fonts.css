@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=Architects+Daughter&display=swap");
+@font-face {
+  font-family: "Saira";
+  src: url(../fonts/Saira/Saira-VariableFont_wdth\,wght.ttf);
+}
+h1 {
+  font-family: "Comic sans MS", cursive, sans-serif;
+}
+
+.mono {
+  font-family: "Courier New", Courier, monospace;
+}
+
+/* the first font listed is preffered, 
+the socond is less-specific but a fall back, and the third is basic*/
+p {
+  font-family: "Times New Roman", Times, serif;
+  /*sizes*/
+  font-size: 16px; /*default size for most browsers*/
+  font-size: 18px; /*slightly larger*/
+  font-size: 12px; /*slightly smaller*/
+  font-size: 1em; /*equal to 100% of the default size*/
+  font-size: 1.5em; /*equal to 150% of the default size*/
+  font-size: 0.5em; /*equal to 50% of the default size*/
+  /*
+  px is a fixed size
+  em is a reletive to the parent */
+}
+p.font-styling {
+  font-weight: bold; /*could be normal, bold, lighter, or a number 100 to 900*/
+  font-style: italic;
+}
+
+.vkuhl {
+  font-family: "Architects Daughter", cursive;
+  font-optical-sizing: auto;
+  font-weight: bold;
+  font-style: normal;
+  font-size: 2em;
+}
+
+.marc {
+  font-family: "Saira";
+  font-weight: bold;
+  font-style: normal;
+  font-size: 2em;
+}

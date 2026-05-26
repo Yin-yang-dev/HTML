@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>sign_up</title>
+  </head>
+  <body>
+    <nav>
+      <a href="details.html">Details page</a>
+    </nav>
+    <nav>
+      <a href="index.html">home</a>
+    </nav>
+    <img src="P5.webp" alt="pantheon 5" />
+    <h1>Sign up page</h1>
+    <p>
+      Thanks for reading the rules and details and if you didn't, please go back
+    </p>
+    <div>
+      <form
+        action="https://webhook.site/dbb7f7b0-b984-4011-99d4-6fe03244b4d6"
+        method="POST"
+      >
+        <div>
+          <label for="Username">Username</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+
+        </div>
+
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input
+            type="tel"
+            id="phone"
+            placeholder="814-746-2817"
+            pattern="{0-9}{3}-[0-9]{3}-[0-9]{4}"
+            name="phone"
+            required
+          />
+        </div> 
+
+        <div>
+          <label for="comment">any additional notes</label>
+          <textarea name="comment" id="comment" rows="5" cols="50"></textarea>
+        </div>
+                <div>
+          <p>Did you read the rules</p>
+          <label for="yes">yes</label>
+          <input type="radio" id="yes" name="regret" value="yes" />
+
+          <label for="no">no</label>
+          <input type="radio" id="bo" name="regret" value="no"/>
+        </div>
+        <div>
+          <input type="submit" value="Submit" />
+          <input type="reset" value="Reset" />
+        </div>
+      </form>
+    </div>
+    <footer>You will get a text if you get accepted</footer>
+  </body>
+</html>
