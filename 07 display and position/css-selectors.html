@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* A very simple, common reset */
+      *,
+      *::before,
+      *::after {
+        box-sizing: border-box; /* Makes padding/border not affect width */
+        margin: 0;
+        padding: 0;
+      }
+      #container,
+      p {
+        position: relative;
+      }
+      #bennet {
+        position: absolute;
+        opacity: 0.3;
+      }
+      body,
+      html {
+        max-height: 100vh;
+        overflow: hidden;
+      }
+      /*
+      in css combinators are used between two selectors to show a relationship
+      */
+      /* select any element inside another element*/
+      #container p {
+        text-decoration: underline;
+      }
+      /*select any p that is a child of a div*/
+      div > p {
+        color: red;
+      }
+      /*select any element that is a sibling (shares the same parent) and comes AFTER a specific element*/
+      #container ~ p {
+        background-color: yellow;
+      }
+      /*NEXT sibling only - must be adjacent*/
+      #container + p {
+        font-size: 2em;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="./images/image (3).png" alt="a cool guy" id="bennet" />
+    <div id="container">
+      <p>This is number 1</p>
+      <p>This is number 2</p>
+
+      <div>
+        <p>This is number 3</p>
+      </div>
+    </div>
+
+    <p>This is number 4</p>
+    <p>This is number 5</p>
+  </body>
+</html>

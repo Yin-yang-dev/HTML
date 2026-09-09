@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      .box {
+        width: 150px;
+        height: 150px;
+        font-size: 8em;
+        text-align: center;
+        border-radius: 15px;
+        color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+
+      #box1 {
+        background-color: hsl(0, 100%, 50%);
+      } /* Red */
+      #box2 {
+        background-color: hsl(60, 100%, 50%);
+        height: 300px;
+      } /* Yellow */
+      #box3 {
+        background-color: hsl(120, 100%, 40%);
+      } /* Green */
+      #box4 {
+        background-color: hsl(210, 100%, 50%);
+      } /* Blue */
+
+      .container {
+        display: flex;
+        flex-direction: row;
+        /*justify content
+                flex-start (default): Items start at the beginning.
+                    flex-end: Items align at the end.
+                    center: Items center in the container.
+                    space-between: Even space between items.
+                    space-around: Space around items, including edges.
+                    space-evenly: Equal space between and around items.
+                
+                */
+
+        /*
+                The cross axis is perpendicular to the main axis (usually up and down).
+
+                    You can control how the boxes align vertically using align-items.
+
+                    Options for align-items:
+                    flex-start: Align at the top.
+                    flex-end: Align at the bottom.
+                    center: Align in the middle.
+                    baseline: Align based on text baseline.
+                */
+        align-items: baseline;
+        /* gap - used too add space between items*/
+        gap: 2em;
+      }
+
+      #box4 {
+        align-self: flex-end;
+      }
+      #box1 {
+        order: 1;
+      }
+      #box4 {
+        order: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="box" id="box1">1</div>
+      <div class="box" id="box2">2</div>
+      <div class="box" id="box3">3</div>
+      <div class="box" id="box4">4</div>
+    </div>
+  </body>
+</html>

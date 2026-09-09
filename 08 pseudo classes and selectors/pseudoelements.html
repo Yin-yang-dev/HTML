@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #p1::first-letter {
+        font-size: 2em;
+      }
+      div > .para:first-child::first-letter {
+        font-size: 2em;
+      }
+
+      .para:nth-child(2)::first-line {
+        text-transform: uppercase;
+      }
+      p::selection {
+        color: green;
+        background-color: lightblue;
+      }
+      li.done::marker {
+        content: "✅";
+      }
+      #videogames > li::before {
+        content: "☯️";
+      }
+      #videogames > li::after {
+        content: "💣";
+      }
+    </style>
+  </head>
+  <body>
+    <h1>pseudo elements</h1>
+    <p id="p1">
+      A pseudo-elements is a special keyword in css that lets you style part of
+      an html element
+      <details>boo</details>
+    </p>
+    <ul id="videogames">
+      <li class="done">Hollow Knight</li>
+      <li>Elden ring</li>
+      <li>Dead space</li>
+      <li class="done">Guitar hero (wii)</li>
+    </ul>
+    <div>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+      <p class="para">
+        Lorem ipsum dolor sit, amet consectetur adipisicing elit. Architecto
+        blanditiis nesciunt ducimus laboriosam inventore omnis id eaque expedita
+        dolore vitae.
+      </p>
+    </div>
+  </body>
+</html>

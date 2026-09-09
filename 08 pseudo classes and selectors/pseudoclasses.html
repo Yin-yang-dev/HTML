@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #btn1 {
+        width: 300px;
+        height: 100px;
+        display: block;
+        background-color: brown;
+        color: white;
+        font-weight: bold;
+        margin: auto;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+      /*The pseudo class*/
+      #btn1:hover {
+        background-color: cyan;
+        color: black;
+      }
+      #btn1:active {
+        background-color: green;
+      }
+      a:hover {
+        color: lightblue;
+        font-size: 1.1em;
+      }
+
+      a:active {
+        color: darkblue;
+        font-size: 1.1em;
+      }
+
+      a:visited {
+        color: gray;
+      }
+
+      a:link {
+        color: skyblue;
+      }
+      .animal {
+        font-weight: bold;
+        color: purple;
+      }
+      .animal:not(.awesome) {
+        color: red;
+        text-decoration: line-through;
+      }
+      /* looks at all elements with class of animal then only goes for ones without the awesome buff*/
+
+      .animal:last-child {
+        font-size: 2em;
+      }
+
+      .animal:nth-child(7) {
+        color: orange;
+      }
+      .animal:nth-child(even) {
+        color: lightgray;
+      }
+      /*
+Selector What It Selects
+li:nth-child(2) The second item
+li:nth-child(odd) All odd-numbered items
+li:nth-child(even) All even-numbered items
+li:nth-child(3n) Every 3rd item (3, 6, 9…)
+li:nth-child(3n+1) Every 3rd item starting at 1 (1, 4, 7…)
+*/
+    </style>
+  </head>
+  <body>
+    <div>
+      <h1>Pseudo Classes</h1>
+      <p>
+        A pseudo-class is a keyword added to a css selector that defines a
+        special state of the element
+      </p>
+      <h2>Example</h2>
+      <button id="btn1">Hover me!</button>
+      <p><a href="https://yahoo.com">Im a link for style </a></p>
+      <ul>
+        <li class="animal">cow</li>
+        <li class="animal awesome">sheep</li>
+        <li class="animal">cat</li>
+        <li class="animal awesome">dog</li>
+        <li class="animal awesome">fish</li>
+        <li class="animal awesome">axolotl</li>
+        <li class="animal awesome">Platypus</li>
+        <li class="animal awesome">duck</li>
+        <li class="animal awesome">Levi</li>
+      </ul>
+    </div>
+  </body>
+</html>
